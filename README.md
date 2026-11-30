@@ -5,10 +5,8 @@
 ## Qué es Git y qué es GitHub
 
 Git es como una máquina del tiempo que instalas en tu ordenador para guardar el historial completo de tus archivos. Cada vez que haces un avance importante en tu proyecto, Git saca una "foto" del estado actual, permitiéndote volver atrás si algo se rompe o probar ideas nuevas sin miedo a perder lo que ya funcionaba.
-
-Por otro lado, GitHub es una plataforma en la nube donde puedes subir esos proyectos que gestionas con Git. Funciona como una red social para programadores y un disco duro online donde guardar tus copias de seguridad, enseñar tu trabajo a otras personas y colaborar en equipo sobre el mismo código sin pisaros los cambios.
-
-La diferencia principal es que **Git es la herramienta local** que hace el trabajo de control de versiones en tu máquina, mientras que **GitHub es el servicio web** donde alojas y compartes esos repositorios en internet. *En resumen: Git es el motor y GitHub es el garaje donde aparcas y enseñas el coche.*
+GitHub es una plataforma donde la gente sube sus repositorios, de manera que cualquier persona puede descargarselo, modificarlo e incluso sugerirle al creador que ponga una versión del código creada por él.
+La diferencia principal es que **Git es la herramienta local** que hace el trabajo de control de versiones en tu máquina, mientras que **GitHub es el servicio web** donde alojas y compartes esos repositorios en internet.
 
 ## Glosario
 
