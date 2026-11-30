@@ -23,6 +23,8 @@ La diferencia principal es que **Git es la herramienta local** que hace el traba
 | **Merge** | Unir los cambios de una rama secundaria dentro de otra rama (normalmente la principal) cuando ya están listos. |
 | **Staging Area** | La "sala de espera" donde preparas y seleccionas exactamente qué archivos modificados quieres incluir en tu próximo *commit*. |
 
+> Guardar un archivo con Ctrl+S solo cambia el disco duro; hacer un commit es lo que realmente lo escribe en la historia del proyecto.
+
 ## El ciclo de trabajo
 
 1. **Modificar:** Creas, editas o borras archivos dentro de la carpeta de tu proyecto en tu ordenador.
