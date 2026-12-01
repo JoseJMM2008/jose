@@ -33,6 +33,15 @@ La diferencia principal es que **Git es la herramienta local** que hace el traba
 3. **Confirmar (Commit):** Guardas definitivamente esa versión en tu historial local con `git commit`, añadiendo un mensaje claro de lo que has hecho.
 4. **Subir (Push):** Envías esos cambios guardados a tu repositorio en GitHub con `git push` para que estén respaldados en la nube.
 
+## Comandos que he usado
+
+
+
+
+
 ## Mi repositorio
 
 <img width="3434" height="1271" alt="repo" src="https://github.com/user-attachments/assets/88245887-bb11-48a6-8afe-33adb0425104" />
+## Que me ha costado más
+
+Lo que más me ha costado han sido los comandos por el tema de que aún no estoy familiarizado con ello, es algo en lo que tengo que mejorar. 
