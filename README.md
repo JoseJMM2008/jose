@@ -74,3 +74,8 @@ Lo que más me ha costado han sido los comandos por el tema de que aún no estoy
 - [x] Lista de comprobación: lista de tareas con casillas marcando lo hecho
 - [x] Enlaces al perfil de GitHub y a la documentación oficial de Git
 
+## Enlaces
+
+[Documentación oficial de git] (https://git-scm.com/docs)
+
+
