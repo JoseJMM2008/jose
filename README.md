@@ -34,6 +34,7 @@ La diferencia principal es que **Git es la herramienta local** que hace el traba
 4. **Subir (Push):** Envías esos cambios guardados a tu repositorio en GitHub con `git push` para que estén respaldados en la nube.
 
 ## Comandos que he usado
+`git --version`
 
 
 
