@@ -34,5 +34,5 @@ La diferencia principal es que **Git es la herramienta local** que hace el traba
 
 ## Mi repositorio
 
-Escritorio/repo.png
+!Escritorio/repo.png
 
