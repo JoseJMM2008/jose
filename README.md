@@ -1,3 +1,4 @@
+<img width="3434" height="1271" alt="repo" src="https://github.com/user-attachments/assets/88245887-bb11-48a6-8afe-33adb0425104" />
 # Mi primer proyecto con Git y GitHub
 
 **José Javier Ming Matos**
@@ -5,6 +6,7 @@
 ## Qué es Git y qué es GitHub
 
 Git es como una máquina del tiempo que instalas en tu ordenador para guardar el historial completo de tus archivos. Cada vez que haces un avance importante en tu proyecto, Git saca una "foto" del estado actual, permitiéndote volver atrás si algo se rompe o probar ideas nuevas sin miedo a perder lo que ya funcionaba.
+<img width="3434" height="1271" alt="repo" src="https://github.com/user-attachments/assets/50aaabef-d95b-4612-b9de-698007cb5901" />
 
 
 GitHub es una plataforma donde la gente sube sus repositorios, de manera que cualquier persona puede descargarselo, modificarlo e incluso sugerirle al creador que ponga una versión del código creada por él.
