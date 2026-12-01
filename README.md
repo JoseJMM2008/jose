@@ -35,12 +35,19 @@ La diferencia principal es que **Git es la herramienta local** que hace el traba
 
 ## Comandos que he usado
 -`git --version`Comprueba si Git está instalado en el sistema y muestra la versión actual.
+
 -`sudo apt update`Actualiza la lista de paquetes disponibles en los repositorios de Debian.
+
 -`sudo apt install git`Instala el programa Git en el ordenador.
+
 -`git config --global user.name "Nombre Apeellido"`Configura el nombre de usuario global que se asociará a tus commits en Git.
+
 -`git config --global user.email "tucorreo@ejemplo.com"`Configura el correo electrónico global que se asociará a tus commits en Git.
+
 -`git config --global init.defaultBranch main`Establece main como el nombre por defecto para la rama principal al crear un nuevo repositorio.
+
 -`git config --global --list`Muestra la lista completa de todas las configuraciones globales que se han guardado en Git.
+
 -`mkdir -p ~/daw`Crea una nueva carpeta llamada daw dentro de tu directorio de usuario.
 
 
